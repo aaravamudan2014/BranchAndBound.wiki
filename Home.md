@@ -16,7 +16,7 @@ However, this solution tree grows exponentially with the number of independent v
 The branch and bound algorithm solves this issue by restricting our conditions for branching on each node. Starting from an initial solution as the root node.
 
 # Results
-Here is some of the results obtained on performing time-study experiments on the HPC cluster.
+Here is some of the results obtained on performing time-study experiments on the HPC cluster. Here, NBins is the number of variables. x-axis is the number of processors. y-axis is the speedup. Clearly, this algorithm has a perfect set of conditions to get a significant speedup. When there are about 4 processors, it seems to be the best situation. The explanation of this is that for each node, we do not know what kind of solution its child produces. So some threads are destined to fail while some end up providing valid direction for finding our optimal solution (It is an np-hard problem)
 
 [[https://github.com/aaravamudan2014/BranchAndBound/blob/master/SpeedupComparison.jpg |alt=octocat]]
 
@@ -24,6 +24,5 @@ Here is some of the results obtained on performing time-study experiments on the
 
 # References
 The image for the tree graph does not belong to me, if you own the image and wish to be references, let me know.
-
 
 
