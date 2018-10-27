@@ -15,7 +15,7 @@ The direct approach to this problem is by enumerating all the solutions in a bin
 However, this solution tree grows exponentially with the number of independent variables. Number of nodes = 2N. Clearly, it is impractical to list all nodes. 
 The branch and bound algorithm solves this issue by restricting our conditions for branching on each node. Starting from an initial solution as the root node.
 
-#Results
+# Results
 Here is some of the results obtained on performing time-study experiments on the HPC cluster.
 
 [[https://github.com/aaravamudan2014/BranchAndBound/blob/master/SpeedupComparison.jpg |alt=octocat]]
