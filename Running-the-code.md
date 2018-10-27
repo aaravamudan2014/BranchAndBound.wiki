@@ -1,7 +1,7 @@
 Welcome to the BranchAndBound wiki!
 # BranchAndBound
 
-This repository contains the code for the implementation of a parallelized branch and bound algorithm. The code is written for a CPU with atleast 12 cores. the implementation uses OpenMP to parallelize the search among different threads.
+This repository contains the code for the implementation of a parallelized branch and bound algorithm. The code is written for a CPU with atleast 12 cores. the implementation uses OpenMP to parallelize the search among different threads. In OMP, the method use to parallelize is a single controller thread which will collect and organize data from other threads. 
 
 # Problem solution formulation
 Finding an optimal solution to the discrete programming problem involves dispatching threads as nodes. A nodes produces two children nodes if it is a better solution than our current objective. The pseudocode is as follows:
